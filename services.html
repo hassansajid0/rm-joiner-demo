@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joinery & Building Services | RM Joiner & Builder Manchester</title>
+  <meta name="description" content="Explore bespoke joinery, kitchen fitting, built in wardrobes, staircases, and home extensions in Manchester. Fully insured tradesmen based in Crumpsall.">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-[#fdfbf7] text-stone-900 antialiased selection:bg-amber-800 selection:text-white">
+
+  <!-- Top Announcement Bar (Rich Warm Charcoal & Gold) -->
+  <div class="bg-[#120f0d] text-stone-300 text-[11px] py-2 px-3 sm:px-4 border-b border-stone-800/80">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center sm:text-left">
+      <div class="flex items-center justify-center gap-1.5 text-amber-400 font-semibold text-[11px]">
+        <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0"></i>
+        <span>Crumpsall Workshop, Manchester</span>
+      </div>
+      <div class="flex items-center justify-center gap-2 text-[11px]">
+        <span class="text-amber-400 font-medium">★ 4.9 (50+ Reviews)</span>
+        <span class="text-stone-600">•</span>
+        <a href="tel:07842385005" class="hover:text-amber-400 font-bold transition text-stone-200">07842 385005</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header (Clean, Polished, Proportional) -->
+  <header id="main-header" class="sticky top-0 z-50 bg-[#161311] border-b border-stone-800 shadow-md transition duration-300">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-18 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2 sm:gap-3 shrink-0 group">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-amber-700 via-amber-800 to-stone-900 p-0.5 shadow-md group-hover:scale-105 transition shrink-0">
+          <div class="w-full h-full rounded-[10px] bg-[#14110f] flex flex-col items-center justify-center border border-amber-500/30">
+            <span class="font-bold text-xs sm:text-sm text-amber-400 leading-none">RM</span>
+            <div class="w-3 sm:w-3.5 h-0.5 bg-amber-500/80 mt-0.5 rounded-full"></div>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-white font-bold text-xs sm:text-sm md:text-base tracking-tight leading-tight group-hover:text-amber-400 transition whitespace-nowrap">
+            RM JOINER & BUILDER
+          </span>
+          <span class="text-[9px] sm:text-[10px] uppercase tracking-wider text-amber-400 font-semibold leading-tight flex items-center gap-1 mt-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+            Crumpsall, Manchester
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-[13px] font-semibold whitespace-nowrap">
+        <a href="index.html" class="text-stone-300 hover:text-amber-400 transition">Home</a>
+        <a href="about.html" class="text-stone-300 hover:text-amber-400 transition">About Us</a>
+        <a href="services.html" class="text-amber-400 font-bold transition">Services</a>
+        <a href="projects.html" class="text-stone-300 hover:text-amber-400 transition">Projects</a>
+        <a href="calculator.html" class="text-stone-300 hover:text-amber-400 transition">Instant Estimator</a>
+        <a href="contact.html" class="text-stone-300 hover:text-amber-400 transition">Contact & Surveys</a>
+      </nav>
+
+      <!-- Right Action Controls -->
+      <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+        <a href="https://wa.me/447842385005?text=Hello%20RM%20Joiner%20and%20Builder%2C%20I%20would%20like%20to%20request%20a%20free%20quote" target="_blank" class="w-9 h-9 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center transition shadow-sm" title="Chat on WhatsApp">
+          <i data-lucide="message-circle" class="w-4 h-4 text-white"></i>
+        </a>
+        <a href="tel:07842385005" class="bg-stone-800/90 hover:bg-stone-700 text-stone-100 border border-stone-700/80 px-3 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span>07842 385005</span>
+        </a>
+        <a href="contact.html" class="bg-amber-700 hover:bg-amber-800 text-white font-bold text-xs px-3.5 py-2 rounded-xl transition shadow-sm">
+          Get Free Quote
+        </a>
+      </div>
+
+      <!-- Mobile Right Controls (Tactile Call + Luxury Menu Button) -->
+      <div class="flex sm:hidden items-center gap-2 shrink-0">
+        <a href="tel:07842385005" class="p-2 rounded-xl bg-[#241f1c] hover:bg-[#2d2723] text-amber-400 border border-stone-700 shadow-sm flex items-center justify-center transition active:scale-95" title="Call Now">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+        </a>
+        <button id="mobile-menu-btn" class="p-2 rounded-xl bg-[#241f1c] hover:bg-[#2d2723] text-amber-400 hover:text-white border border-stone-700 shadow-sm flex items-center justify-center transition active:scale-95" aria-label="Open Navigation Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Luxury Mobile Drawer (Appealing, Tactile, High-End Craftsman) -->
+  <div id="mobile-menu-drawer" class="fixed inset-0 z-50 bg-[#120f0d]/98 backdrop-blur-xl hidden flex-col justify-between p-5 sm:p-6 overflow-y-auto">
+    <div class="space-y-6">
+      
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between pb-4 border-b border-stone-800">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-700 via-amber-800 to-stone-900 p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full rounded-[10px] bg-[#14110f] flex flex-col items-center justify-center border border-amber-500/30">
+              <span class="font-bold text-xs text-amber-400 leading-none">RM</span>
+              <div class="w-3.5 h-0.5 bg-amber-500/80 mt-0.5 rounded-full"></div>
+            </div>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-white font-bold text-sm tracking-tight leading-tight">RM JOINER & BUILDER</span>
+            <span class="text-[10px] uppercase tracking-wider text-amber-400 font-semibold leading-tight flex items-center gap-1 mt-0.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+              Crumpsall Workshop, Manchester
+            </span>
+          </div>
+        </div>
+        <button id="mobile-menu-close" class="w-9 h-9 rounded-xl bg-stone-800/80 hover:bg-stone-700 text-stone-300 hover:text-white border border-stone-700/80 flex items-center justify-center transition active:scale-95" aria-label="Close Navigation Menu">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Navigation Links List with Icons and Subtitles -->
+      <nav class="flex flex-col gap-2">
+        
+        <a href="index.html" class="flex items-center justify-between p-3 rounded-2xl bg-stone-900/60 hover:bg-[#1c1815] border border-stone-800 hover:border-amber-500/30 text-stone-200 hover:text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-800 text-stone-300 group-hover:text-amber-400 flex items-center justify-center shrink-0">
+              <i data-lucide="home" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="block font-semibold text-sm">Home</span>
+              <span class="block text-[10px] text-stone-500">Master Joinery & Building</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-stone-600 group-hover:text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="about.html" class="flex items-center justify-between p-3 rounded-2xl bg-stone-900/60 hover:bg-[#1c1815] border border-stone-800 hover:border-amber-500/30 text-stone-200 hover:text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-800 text-stone-300 group-hover:text-amber-400 flex items-center justify-center shrink-0">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="block font-semibold text-sm">About Our Workshop</span>
+              <span class="block text-[10px] text-stone-500">15+ Years Manchester Heritage</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-stone-600 group-hover:text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="services.html" class="flex items-center justify-between p-3 rounded-2xl bg-[#1c1815] border border-amber-500/30 text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-amber-800/40 text-amber-400 border border-amber-600/30 flex items-center justify-center shrink-0">
+              <i data-lucide="hammer" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="block font-bold text-sm text-white">Our Joinery Services</span>
+              <span class="block text-[10px] text-stone-400">Kitchens, Wardrobes & Extensions</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="projects.html" class="flex items-center justify-between p-3 rounded-2xl bg-stone-900/60 hover:bg-[#1c1815] border border-stone-800 hover:border-amber-500/30 text-stone-200 hover:text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-800 text-stone-300 group-hover:text-amber-400 flex items-center justify-center shrink-0">
+              <i data-lucide="image" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="block font-semibold text-sm">Project Portfolio</span>
+              <span class="block text-[10px] text-stone-500">Verified Manchester Handovers</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-stone-600 group-hover:text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="calculator.html" class="flex items-center justify-between p-3 rounded-2xl bg-stone-900/60 hover:bg-[#1c1815] border border-stone-800 hover:border-amber-500/30 text-stone-200 hover:text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-800 text-stone-300 group-hover:text-amber-400 flex items-center justify-center shrink-0">
+              <i data-lucide="calculator" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <span class="font-semibold text-sm">Instant Cost Estimator</span>
+                <span class="text-[9px] px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-400 font-bold">Interactive</span>
+              </div>
+              <span class="block text-[10px] text-stone-500">Calculate Project Price Range</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-stone-600 group-hover:text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+        <a href="contact.html" class="flex items-center justify-between p-3 rounded-2xl bg-stone-900/60 hover:bg-[#1c1815] border border-stone-800 hover:border-amber-500/30 text-stone-200 hover:text-white transition group">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-800 text-stone-300 group-hover:text-amber-400 flex items-center justify-center shrink-0">
+              <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <span class="block font-semibold text-sm">Contact & Free Survey</span>
+              <span class="block text-[10px] text-stone-500">Direct Master Joiner Booking</span>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-stone-600 group-hover:text-amber-400 group-hover:translate-x-1 transition"></i>
+        </a>
+
+      </nav>
+
+    </div>
+
+    <!-- Drawer Footer Actions -->
+    <div class="pt-5 border-t border-stone-800/80 space-y-3 mt-6">
+      <div class="grid grid-cols-2 gap-2.5">
+        <a href="tel:07842385005" class="btn-primary text-xs py-3 px-3 flex items-center justify-center gap-2 shadow-md">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+          <span>07842 385005</span>
+        </a>
+        <a href="https://wa.me/447842385005?text=Hello%20RM%20Joiner%20and%20Builder%2C%20I%20would%20like%20to%20request%20a%20free%20quote" target="_blank" class="bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs py-3 px-3 rounded-xl flex items-center justify-center gap-2 transition shadow-md">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+      <div class="text-center text-[10px] text-stone-500 font-medium pt-1 flex items-center justify-center gap-2">
+        <span class="text-amber-400">★ 4.9 Rating (50+ Reviews)</span>
+        <span>•</span>
+        <span>Crumpsall, Manchester M8 5AT</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- UNIQUE HERO DESIGN FOR SERVICES: ARCHITECTURAL DIRECTORY & 4-CARD QUICK JUMP SELECTOR -->
+  <section class="relative bg-[#faf5ed] border-b border-stone-200 py-10 sm:py-16 overflow-hidden timber-texture-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Top Service Masthead -->
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-amber-900/20 text-amber-900 text-[10px] sm:text-xs font-bold uppercase tracking-wider shadow-sm">
+          <i data-lucide="wrench" class="w-3.5 h-3.5 text-amber-800"></i>
+          Complete Domestic & Commercial Building Solutions
+        </div>
+        <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-stone-900 tracking-tight leading-[1.24]">
+          Precision Joinery, Custom Cabinetry & Structural Building
+        </h1>
+        <p class="text-stone-700 text-xs sm:text-base leading-relaxed max-w-2xl mx-auto font-normal">
+          Explore our specialized trade divisions below. Every project is measured with laser precision, precision cut in our workshop, and installed with surgical site care.
+        </p>
+      </div>
+
+      <!-- Interactive 4-Card Trade Selector Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5 mt-8">
+        
+        <a href="#service-kitchens" class="tilt-card group p-5 rounded-3xl bg-white border border-stone-200 shadow-craftsman hover:border-amber-800 transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-[#f5ece1] flex items-center justify-center text-amber-800 group-hover:bg-amber-800 group-hover:text-white transition">
+              <i data-lucide="utensils" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-stone-900 text-base group-hover:text-amber-900 transition">Fitted Kitchens</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Handcrafted cabinetry, solid oak and quartz worktops, and appliance fitting.</p>
+          </div>
+          <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-amber-800">
+            <span>View Details</span>
+            <i data-lucide="arrow-down" class="w-3.5 h-3.5 group-hover:translate-y-0.5 transition"></i>
+          </div>
+        </a>
+
+        <a href="#service-wardrobes" class="tilt-card group p-5 rounded-3xl bg-white border border-stone-200 shadow-craftsman hover:border-amber-800 transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-[#f5ece1] flex items-center justify-center text-amber-800 group-hover:bg-amber-800 group-hover:text-white transition">
+              <i data-lucide="layout-grid" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-stone-900 text-base group-hover:text-amber-900 transition">Bespoke Wardrobes</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Victorian alcoves, floor to ceiling storage, and fluted LED media walls.</p>
+          </div>
+          <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-amber-800">
+            <span>View Details</span>
+            <i data-lucide="arrow-down" class="w-3.5 h-3.5 group-hover:translate-y-0.5 transition"></i>
+          </div>
+        </a>
+
+        <a href="#service-joinery" class="tilt-card group p-5 rounded-3xl bg-white border border-stone-200 shadow-craftsman hover:border-amber-800 transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-[#f5ece1] flex items-center justify-center text-amber-800 group-hover:bg-amber-800 group-hover:text-white transition">
+              <i data-lucide="door-open" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-stone-900 text-base group-hover:text-amber-900 transition">Staircases & Doors</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Solid oak interior doors, modern glass balustrades, and period trims.</p>
+          </div>
+          <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-amber-800">
+            <span>View Details</span>
+            <i data-lucide="arrow-down" class="w-3.5 h-3.5 group-hover:translate-y-0.5 transition"></i>
+          </div>
+        </a>
+
+        <a href="#service-extensions" class="tilt-card group p-5 rounded-3xl bg-white border border-stone-200 shadow-craftsman hover:border-amber-800 transition flex flex-col justify-between space-y-3">
+          <div class="space-y-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-[#f5ece1] flex items-center justify-center text-amber-800 group-hover:bg-amber-800 group-hover:text-white transition">
+              <i data-lucide="home" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif font-bold text-stone-900 text-base group-hover:text-amber-900 transition">Extensions & Framing</h3>
+            <p class="text-xs text-stone-600 leading-relaxed">Structural RSJ box ins, roof lantern openings, and complete conversions.</p>
+          </div>
+          <div class="pt-2 border-t border-stone-100 flex items-center justify-between text-xs font-bold text-amber-800">
+            <span>View Details</span>
+            <i data-lucide="arrow-down" class="w-3.5 h-3.5 group-hover:translate-y-0.5 transition"></i>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Guarantee Badges Strip -->
+      <div class="mt-8 pt-6 border-t border-stone-300/80 flex flex-wrap justify-center items-center gap-6 text-xs text-stone-600 font-semibold reveal-up">
+        <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-4 h-4 text-amber-800"></i> £2,000,000 Public Liability</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="sparkles" class="w-4 h-4 text-amber-800"></i> High Filtration Dust Extraction</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 text-amber-800"></i> Fixed Start and Handover Dates</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6 DETAILED SERVICE SHOWCASES -->
+  <section class="py-18 sm:py-20 bg-[#fdfbf7] border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-18 sm:space-y-20">
+      
+      <!-- Service 1: Kitchens -->
+      <div id="service-kitchens" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center scroll-mt-24">
+        <div class="lg:col-span-6 space-y-4 reveal-left">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800">
+            <span class="w-5 h-0.5 bg-amber-700"></span> Service 01
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+            Bespoke Fitted Kitchens & Worktop Installation
+          </h2>
+          <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+            The kitchen is the heart of your home. We design, build, and install bespoke kitchens that balance elegance with heavy everyday functionality. Whether you desire classic English shaker cabinetry or sleek handleless contemporary lines, we handle everything from bare walls to the final polish.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium text-stone-800 pt-1">
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Solid Oak & Quartz Worktops
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Soft Close German Drawer Runners
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Integrated Appliance Housing
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Complete Plumbing Coordination
+            </div>
+          </div>
+          <div class="pt-2 flex gap-3">
+            <a href="contact.html" class="btn-primary text-xs sm:text-sm py-2.5 px-5">Book Kitchen Survey</a>
+            <a href="calculator.html" class="btn-secondary text-xs sm:text-sm py-2.5 px-4">Estimate Cost</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6 reveal-right delay-200">
+          <div class="rounded-3xl overflow-hidden shadow-craftsman-lg border border-stone-200 h-[340px] sm:h-[380px]">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80" alt="Bespoke Fitted Kitchen Manchester" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2: Built In Wardrobes -->
+      <div id="service-wardrobes" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center scroll-mt-24">
+        <div class="lg:col-span-6 lg:order-2 space-y-4 reveal-right">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800">
+            <span class="w-5 h-0.5 bg-amber-700"></span> Service 02
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+            Built In Wardrobes, Media Walls & Alcove Storage
+          </h2>
+          <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+            Standard flat pack furniture wastes precious room volume and leaves awkward dust gathering gaps. Our custom fitted storage is hand scribed to your exact ceiling height and floor contours, providing up to 40% more organized storage space.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium text-stone-800 pt-1">
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Victorian Alcove Fitted Units
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Integrated Warm LED Channel Lighting
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Concealed Media Cable Management
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Custom Interior Shelving Layouts
+            </div>
+          </div>
+          <div class="pt-2 flex gap-3">
+            <a href="contact.html" class="btn-primary text-xs sm:text-sm py-2.5 px-5">Design Your Wardrobes</a>
+            <a href="calculator.html" class="btn-secondary text-xs sm:text-sm py-2.5 px-4">Price Estimator</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6 lg:order-1 reveal-left delay-200">
+          <div class="rounded-3xl overflow-hidden shadow-craftsman-lg border border-stone-200 h-[340px] sm:h-[380px]">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=80" alt="Custom Wardrobes Manchester" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3: Staircases & Doors -->
+      <div id="service-joinery" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center scroll-mt-24">
+        <div class="lg:col-span-6 space-y-4 reveal-left">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800">
+            <span class="w-5 h-0.5 bg-amber-700"></span> Service 03
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+            Architectural Joinery, Staircases & Solid Doors
+          </h2>
+          <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+            Upgrade the hallway and room transitions of your home. We replace creaking flights, install contemporary glass or traditional turned oak spindles, and hang solid oak internal doors with precision mortice latch fittings.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium text-stone-800 pt-1">
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Solid Oak Internal & Fire Doors
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Hardwood Handrails & Balustrades
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Period Architraves & Deep Skirting
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Squeak Free Stair Refurbishment
+            </div>
+          </div>
+          <div class="pt-2 flex gap-3">
+            <a href="contact.html" class="btn-primary text-xs sm:text-sm py-2.5 px-5">Request Door Survey</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6 reveal-right delay-200">
+          <div class="rounded-3xl overflow-hidden shadow-craftsman-lg border border-stone-200 h-[340px] sm:h-[380px]">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" alt="Staircase Joinery" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 4: Extensions & Structural Works -->
+      <div id="service-extensions" class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center scroll-mt-24">
+        <div class="lg:col-span-6 lg:order-2 space-y-4 reveal-right">
+          <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800">
+            <span class="w-5 h-0.5 bg-amber-700"></span> Service 04
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+            Home Extensions, Loft Conversions & Structural Carpentry
+          </h2>
+          <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+            Need more living space for your expanding family? We manage full ground floor extensions, rear kitchen knock throughs, dormer roof framing, and complete internal structural timber installations conforming to Greater Manchester building control.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-medium text-stone-800 pt-1">
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Structural RSJ Steel Box In & Joists
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Dormer Loft Timber Framing
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Insulated Sub Floors & Stud Walls
+            </div>
+            <div class="p-3 rounded-2xl bg-[#faf5ed] border border-stone-200 flex items-center gap-2">
+              <i data-lucide="check" class="w-3.5 h-3.5 text-amber-800"></i> Full Building Regulations Approval
+            </div>
+          </div>
+          <div class="pt-2 flex gap-3">
+            <a href="contact.html" class="btn-primary text-xs sm:text-sm py-2.5 px-5">Book Extension Consultation</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6 lg:order-1 reveal-left delay-200">
+          <div class="rounded-3xl overflow-hidden shadow-craftsman-lg border border-stone-200 h-[340px] sm:h-[380px]">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Home Extension Manchester" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OUR 4 STEP WORKING PROCESS -->
+  <section class="py-18 sm:py-20 bg-[#faf5ed] border-b border-stone-200 timber-texture-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto space-y-3 reveal-up">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-800">How We Work</span>
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+          Our Four Step Journey to Flawless Delivery
+        </h2>
+        <p class="text-stone-600 text-xs sm:text-sm">
+          From the first call to the final signoff, our process is clear, respectful, and organized.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+        
+        <div class="bg-white p-6 sm:p-7 rounded-3xl border border-stone-200 shadow-craftsman space-y-2.5 relative reveal-left delay-100">
+          <span class="text-2xl sm:text-3xl font-serif font-bold text-amber-800">01</span>
+          <h3 class="text-base font-serif font-bold text-stone-900">Free Home Survey</h3>
+          <p class="text-stone-600 text-xs leading-relaxed">
+            We visit your Manchester property, listen to your requirements, inspect the space, and take laser accurate measurements.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-3xl border border-stone-200 shadow-craftsman space-y-2.5 relative reveal-up delay-200">
+          <span class="text-2xl sm:text-3xl font-serif font-bold text-amber-800">02</span>
+          <h3 class="text-base font-serif font-bold text-stone-900">Fixed Price Proposal</h3>
+          <p class="text-stone-600 text-xs leading-relaxed">
+            You receive a transparent, written quotation detailing materials, hardware specifications, and estimated completion timeline.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-3xl border border-stone-200 shadow-craftsman space-y-2.5 relative reveal-up delay-300">
+          <span class="text-2xl sm:text-3xl font-serif font-bold text-amber-800">03</span>
+          <h3 class="text-base font-serif font-bold text-stone-900">Master Crafting & Fit</h3>
+          <p class="text-stone-600 text-xs leading-relaxed">
+            We arrive promptly at 8:00 AM on agreed dates, protect all floors, fit with surgical precision, and clean the work site daily.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 sm:p-7 rounded-3xl border border-stone-200 shadow-craftsman space-y-2.5 relative reveal-right delay-400">
+          <span class="text-2xl sm:text-3xl font-serif font-bold text-amber-800">04</span>
+          <h3 class="text-base font-serif font-bold text-stone-900">Walkthrough & Handover</h3>
+          <p class="text-stone-600 text-xs leading-relaxed">
+            We walk you through every drawer, hinge, and timber joint to ensure 100% complete satisfaction before final signoff.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="py-14 bg-[#fdfbf7]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 reveal-up">
+      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-stone-900">
+        Looking for a Quotation for Your Joinery Project?
+      </h2>
+      <p class="text-stone-600 text-xs sm:text-sm max-w-xl mx-auto">
+        Speak directly with RM Joiner & Builder. We are based on Ash Tree Road in Crumpsall and look forward to helping you improve your home.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+        <a href="tel:07842385005" class="btn-primary py-3 px-6 text-xs sm:text-sm flex items-center justify-center gap-2">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          Call 07842 385005
+        </a>
+        <a href="calculator.html" class="btn-secondary py-3 px-6 text-xs sm:text-sm">
+          Try Interactive Cost Estimator
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#14110f] text-stone-400 text-xs sm:text-sm pt-14 pb-10 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 pb-10 border-b border-stone-800">
+        
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-amber-800 flex items-center justify-center text-white font-bold text-sm">RM</div>
+            <span class="text-white font-serif font-bold text-base">RM JOINER & BUILDER</span>
+          </div>
+          <p class="text-xs text-stone-400 leading-relaxed max-w-sm">
+            Professional joinery, architectural carpentry, and building renovations based in Crumpsall, Manchester. High standards, transparent quotes, and proud master craftsmanship.
+          </p>
+          <div class="text-xs text-stone-400 space-y-1">
+            <p><strong class="text-stone-200">Address:</strong> 42 Ash Tree Rd, Crumpsall, Manchester M8 5AT</p>
+            <p><strong class="text-stone-200">Phone:</strong> <a href="tel:07842385005" class="text-amber-400 hover:underline">07842 385005</a></p>
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="index.html" class="hover:text-amber-400 transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-amber-400 transition">About Our Workshop</a></li>
+            <li><a href="services.html" class="hover:text-amber-400 transition">Joinery Services</a></li>
+            <li><a href="projects.html" class="hover:text-amber-400 transition">Project Portfolio</a></li>
+            <li><a href="calculator.html" class="hover:text-amber-400 transition">Instant Estimator</a></li>
+            <li><a href="contact.html" class="hover:text-amber-400 transition">Contact & Surveys</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white">Our Services</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="services.html" class="hover:text-amber-400 transition">Fitted Kitchens</a></li>
+            <li><a href="services.html" class="hover:text-amber-400 transition">Bespoke Wardrobes</a></li>
+            <li><a href="services.html" class="hover:text-amber-400 transition">Custom Cabinetry</a></li>
+            <li><a href="services.html" class="hover:text-amber-400 transition">Home Extensions</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white">Manchester Areas</h4>
+          <ul class="space-y-1 text-xs text-stone-400">
+            <li>Crumpsall & Cheetham Hill</li>
+            <li>Prestwich & Whitefield</li>
+            <li>Salford & Salford Quays</li>
+            <li>Didsbury & Chorlton</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-stone-500">
+        <p>© 2026 RM Joiner & Builder. All rights reserved. Registered in England.</p>
+        <p class="flex items-center gap-1">
+          <span>Demo Designed & Presented by</span>
+          <a href="https://webliyam.com" target="_blank" class="text-amber-400 font-bold hover:underline">Webliyam.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/tilt.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
